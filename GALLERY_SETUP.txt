@@ -1,0 +1,154 @@
+========================================
+HOW TO ADD YOUR PHOTO GALLERY
+========================================
+
+Perfect! Your website now has a stunning Photo Gallery section where you can display 
+all 10 of your precious memories together!
+
+YOUR PHOTOS TO ADD:
+========================================
+1. Screenshot (26).png
+2. Screenshot (27).png
+3. Screenshot (28).png
+4. Screenshot (29).png
+5. Screenshot (30).png
+6. Screenshot (31).png
+7. Screenshot (32).png
+8. Screenshot 2025-11-14 212239.png
+9. Screenshot 2025-11-14 214047.png
+10. Screenshot 2025-11-14 214110.png
+
+STEP-BY-STEP INSTRUCTIONS:
+========================================
+
+1. RENAME YOUR PHOTOS
+   Rename your photos to match the file names the website expects:
+   
+   Screenshot (26).png        →  photo1.jpg (or photo1.png)
+   Screenshot (27).png        →  photo2.jpg (or photo2.png)
+   Screenshot (28).png        →  photo3.jpg (or photo3.png)
+   Screenshot (29).png        →  photo4.jpg (or photo4.png)
+   Screenshot (30).png        →  photo5.jpg (or photo5.png)
+   Screenshot (31).png        →  photo6.jpg (or photo6.png)
+   Screenshot (32).png        →  photo7.jpg (or photo7.png)
+   Screenshot 2025-11-14 212239.png  →  photo8.jpg (or photo8.png)
+   Screenshot 2025-11-14 214047.png  →  photo9.jpg (or photo9.png)
+   Screenshot 2025-11-14 214110.png  →  photo10.jpg (or photo10.png)
+
+2. SAVE PHOTOS TO YOUR FOLDER
+   Copy all renamed photos to your 5TH folder
+   
+   Your folder should look like:
+   
+   5TH/
+   ├── index.html
+   ├── styles.css
+   ├── script.js
+   ├── memory.jpg
+   ├── photo1.jpg
+   ├── photo2.jpg
+   ├── photo3.jpg
+   ├── photo4.jpg
+   ├── photo5.jpg
+   ├── photo6.jpg
+   ├── photo7.jpg
+   ├── photo8.jpg
+   ├── photo9.jpg
+   ├── photo10.jpg
+   └── SETUP_PHOTO.txt
+
+3. OPEN YOUR WEBSITE
+   Open index.html in your browser
+   Scroll to the "Gallery of Memories" section
+   All 10 photos will now appear in a beautiful grid!
+
+4. INTERACT WITH THE GALLERY
+   - Click any photo to open it in a full-screen modal view
+   - Use arrow buttons (❮ ❯) to navigate between photos
+   - Click the X button or press ESC to close
+   - Click the backdrop to close
+   - Photos have beautiful hover effects!
+
+FEATURES:
+========================================
+✨ Professional Photo Grid Layout
+💫 Smooth Hover Animations with Scale & Glow
+🎬 Full-screen Photo Viewer Modal
+➡️ Photo Navigation (Previous/Next)
+📱 Fully Responsive (Mobile, Tablet, Desktop)
+🌌 Night Theme with Beautiful Effects
+💕 Glowing Border Effects on Hover
+⚡ Smooth Transitions & Animations
+
+FILE FORMAT:
+========================================
+- JPG format: Smaller file size, best for photos
+- PNG format: Higher quality, can be larger
+
+Recommendation: Convert PNG screenshots to JPG for better performance
+(Most online converters available: cloudconvert.com, convertio.co, etc.)
+
+OPTIONAL: CUSTOMIZE FILE NAMES
+========================================
+
+If you prefer different names, edit index.html:
+Find: <img src="photo1.jpg" alt="Memory 1">
+Change to: <img src="my-photo-1.jpg" alt="Memory 1">
+
+Then name your file to match: my-photo-1.jpg
+
+TROUBLESHOOTING:
+========================================
+
+Photos not showing?
+1. Check file names match exactly (case-sensitive on some systems)
+2. Verify all 10 photos are in the 5TH folder
+3. Make sure file extensions are correct (.jpg or .png)
+4. Try refreshing your browser (Ctrl+F5 or Cmd+Shift+R)
+
+Modal not opening?
+- Make sure JavaScript is enabled in your browser
+- Try a different browser (Chrome, Firefox, Safari, Edge)
+
+Photos look blurry?
+- Use JPG format instead of PNG
+- Higher quality source images will look better
+
+CUSTOMIZE THE GALLERY:
+========================================
+
+To add more or fewer photos:
+1. Add/remove <div class="gallery-item"> blocks in index.html
+2. Update the img src to photo11.jpg, photo12.jpg, etc.
+3. CSS grid will automatically adjust to fit
+
+To customize the section title:
+1. Find: "Gallery of Memories"
+2. Change to: "Our Beautiful Moments" or anything you prefer!
+
+To customize the subtitle:
+1. Find: "Every moment with you is precious..."
+2. Write your own message!
+
+========================================
+SECTION ORDER ON YOUR WEBSITE:
+========================================
+
+1. Navigation Bar
+2. Hero Section (Five Months)
+3. Story Timeline (4 chapters)
+4. Message Cards
+5. Dedication Letter (To You)
+6. Video Call Memory Section
+7. ★ PHOTO GALLERY ★ (NEW!)
+8. Celebration Button
+9. Footer
+
+The gallery appears right before the celebration button,
+making it the perfect place to showcase all your memories! 💕
+
+========================================
+When she sees all these photos of you both,
+she'll realize how much these moments mean to you.
+Every screenshot = every precious memory you're treasuring. 💕
+========================================

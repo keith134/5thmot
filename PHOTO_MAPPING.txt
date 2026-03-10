@@ -1,0 +1,154 @@
+QUICK PHOTO MAPPING GUIDE
+========================================
+
+Copy this mapping to rename your files correctly:
+
+FROM (Original File)              TO (New Name)
+────────────────────────────────────────────────────
+Screenshot (26).png       →       photo1.jpg
+Screenshot (27).png       →       photo2.jpg
+Screenshot (28).png       →       photo3.jpg
+Screenshot (29).png       →       photo4.jpg
+Screenshot (30).png       →       photo5.jpg
+Screenshot (31).png       →       photo6.jpg
+Screenshot (32).png       →       photo7.jpg
+Screenshot 2025-11-14 212239.png  →  photo8.jpg
+Screenshot 2025-11-14 214047.png  →  photo9.jpg
+Screenshot 2025-11-14 214110.png  →  photo10.jpg
+
+WINDOWS FILE RENAMING:
+========================================
+
+Method 1: Right-Click Rename
+1. Right-click Screenshot (26).png
+2. Click "Rename"
+3. Type: photo1.jpg
+4. Press Enter
+5. Repeat for all 10 files
+
+Method 2: Using Microsoft Photos App
+1. Open Microsoft Photos
+2. Click "Edit" on each image
+3. Click "..."
+4. Select "Rename"
+5. Type new name
+
+Method 3: Using Batch Rename Tool
+Download ReNamer (free):
+https://www.den4b.com/products/renamer
+
+QUICK STEPS AFTER RENAMING:
+========================================
+
+1. Rename all 10 photos using the mapping above
+2. Move all 10 photos to your 5TH folder
+3. Open index.html in your browser
+4. Scroll to "Gallery of Memories"
+5. Click on any photo to see it full-screen
+6. Use arrows to browse through all memories
+
+OPTIONAL: CONVERT PNG TO JPG
+========================================
+
+PNG files can be large. Converting to JPG makes them smaller:
+
+Free Online Converter:
+cloudconvert.com/png-to-jpg
+1. Upload your PNG file
+2. Select JPG as output
+3. Download the JPG file
+4. Rename following the mapping above
+
+Or use built-in Windows Tool:
+1. Right-click PNG file
+2. Open With → Photos
+3. Click "Edit"
+4. Click "..."
+5. "Save as copy" and choose JPG format
+
+COMPLETE EXAMPLE:
+========================================
+
+Say you have these files in Downloads:
+
+Before:
+- Screenshot (26).png
+- Screenshot (27).png
+- Screenshot (28).png
+[etc...]
+
+Step 1: Rename to photo1.jpg, photo2.jpg, etc.
+Step 2: Move files to: C:\Users\63936\Desktop\5TH\
+Step 3: Your 5TH folder now contains:
+
+C:\Users\63936\Desktop\5TH\
+├── index.html
+├── styles.css
+├── script.js
+├── memory.jpg
+├── photo1.jpg ✓
+├── photo2.jpg ✓
+├── photo3.jpg ✓
+├── photo4.jpg ✓
+├── photo5.jpg ✓
+├── photo6.jpg ✓
+├── photo7.jpg ✓
+├── photo8.jpg ✓
+├── photo9.jpg ✓
+├── photo10.jpg ✓
+└── other files...
+
+Step 4: Open index.html → Done! 🎉
+
+GALLERY FEATURES:
+========================================
+
+✨ Beautiful Grid Layout
+   - Desktop: 4-5 photos per row
+   - Tablet: 2-3 photos per row
+   - Mobile: 1-2 photos per row
+
+💫 Hover Effects:
+   - Photos scale up (1.08x)
+   - Brightness increases
+   - Glow effect appears
+   - Smooth animations
+
+🎬 Full-Screen Viewer:
+   - Click any photo to view large
+   - Previous/Next arrows to navigate
+   - Press ESC to close
+   - Click X button to close
+   - Click background to close
+
+🌌 Night Theme Styling:
+   - Dark background
+   - Pink/purple borders & glow
+   - Matches your website perfectly
+   - Professional look
+
+IMPORTANT NOTES:
+========================================
+
+File Names ARE Case-Sensitive on macOS/Linux
+Windows is case-insensitive (photo1.jpg, PHOTO1.JPG, Photo1.Jpg all work)
+Recommended: Use lowercase file names
+
+File Format: photo1.jpg (exactly this format)
+Don't use: photo_1.jpg, photo-1.jpg, photo 1.jpg
+
+If you want DIFFERENT file names:
+Edit index.html and change the src attributes to match
+
+The gallery loads images in order: photo1.jpg through photo10.jpg
+
+If you only want 5 photos:
+1. Delete the extra gallery-item divs from HTML
+2. Name your photos photo1.jpg through photo5.jpg
+3. Leave photo6.jpg through photo10.jpg out
+
+========================================
+You're all set! Follow these steps and 
+your girlfriend will see a beautiful gallery 
+of all your precious moments together! 💕
+========================================

@@ -1,0 +1,69 @@
+========================================
+HOW TO ADD YOUR VIDEO CALL PHOTO
+========================================
+
+IMPORTANT: Your website now has a beautiful new section called "I Really Miss This" 
+that displays your video call memory photo!
+
+STEPS TO ADD YOUR PHOTO:
+
+1. Choose Your Photo
+   - Select one of your favorite photos from your video calls together
+   - Any of the photos from the messenger call work great!
+   - The photo should ideally be 500x600px or similar (portrait orientation works best)
+
+2. Save Your Photo as "memory.jpg"
+   - Save/copy your chosen photo to your 5TH folder
+   - Name it exactly: "memory.jpg" (or memory.png if it's a PNG file)
+   
+   If using PNG, also update the HTML:
+   - Open index.html in a text editor
+   - Find the line: <img src="memory.jpg" alt="Our Video Call Memory">
+   - Change "memory.jpg" to "memory.png"
+
+3. File Location
+   Your folder should look like this:
+   
+   5TH/
+   ├── index.html
+   ├── styles.css
+   ├── script.js
+   ├── memory.jpg  ← ADD YOUR PHOTO HERE
+   └── README.md
+
+4. Test Your Website
+   - Open index.html in your browser
+   - Scroll to the "I Really Miss This" section
+   - Your beautiful photo should now appear!
+
+CUSTOMIZATION:
+
+You can edit the message in index.html to personalize it even more:
+- Find the section with "Video Calls That I Miss"
+- Edit any of the text in the memory-message paragraphs
+- Change anything you want to make it more personal!
+
+PHOTO TIPS:
+- Use a clear, well-lit photo
+- Portrait orientation looks best
+- File size should be under 5MB for best performance
+- JPG or PNG formats work great
+
+Need help? The photo section is designed to work on mobile and desktop perfectly!
+
+========================================
+MESSAGE PREVIEW:
+========================================
+
+The section displays a heartfelt message about missing your video calls together, 
+with these key messages:
+
+✨ "I miss seeing your beautiful face light up the screen"
+✨ "I miss your laugh. I miss the way you smile at the camera"
+✨ "I'm keeping this memory close. Someday soon, we'll have more time"
+✨ "know that you're always with me. 💕"
+
+This memory section appears right after the "To You" dedication letter
+and before the "Here's to Us" celebration button.
+
+Perfect for reminding her of those precious moments together! 💕
